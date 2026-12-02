@@ -169,6 +169,8 @@ The content of the repository is licensed under the [CC BY-NC-ND](https://creati
 
 All texts of the corpus are in the public domain.
 
+Zenodo: https://doi.org/10.5281/zenodo.15521399
+
 # Acknowledgements
 
 The authors acknowledge the support of the National Laboratory for Digital
