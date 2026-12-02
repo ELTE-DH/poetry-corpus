@@ -133,24 +133,37 @@ By changing the name and the position of certain elements and attributes in leve
 
 # Contributors
 
-- [Gábor Palkó](https://github.com/luhpeg) (design, data model)
-- [Péter Horváth](https://github.com/horvathpeti99) (design, annotation scripts)
-- [Balázs Indig](https://github.com/dlazesz) (linguistic analysis)
-- [Zsófia Fellegi](https://github.com/zsofiafellegi) (TEI XML specification)
-- [Eszter Szlávich](https://github.com/sz-eszter) (data checking)
-- [Bajzát Tímea Borbála](https://github.com/bajzattimi) (data checking)
-- [Zsófia Sárközi-Lindner](https://github.com/sarkozizsofia) (data checking)
-- [Bence Vida](https://github.com/VidaBence) (data checking)
-- [Aslihan Karabulut](https://github.com/arakaslihan) (data checking)
-- [Mária Timári](https://github.com/MariaTimari) (data checking)
+- [Péter Horváth](https://github.com/horvathpeti99) (corpus design, automatic grammatical and poetic annotation, data model, data curation)
+- [Balázs Indig](https://github.com/dlazesz) (automatic grammatical annotation)
+- [Zsófia Fellegi](https://github.com/zsofiafellegi) (data model)
+- [Eszter Szlávich](https://github.com/sz-eszter) (data curation)
+- [Bajzát Tímea Borbála](https://github.com/bajzattimi) (data curation)
+- [Zsófia Sárközi-Lindner](https://github.com/sarkozizsofia) (data curation)
+- [Bence Vida](https://github.com/VidaBence) (data curation)
+- [Aslihan Karabulut](https://github.com/arakaslihan) (data curation)
+- [Mária Timári](https://github.com/MariaTimari) (data curation)
+- [Gábor Palkó](https://github.com/luhpeg) (corpus design, data model, project leadership)
+
 
 # Citing and License
 
 If you use ELTE Poetry Corpus, please cite one of the following articles:
 
+Horváth, Péter – Kundráth, Péter – Indig, Balázs – Fellegi, Zsófia – Szlávich, Eszter – Bajzát, Tímea Borbála – Sárközi-Lindner, Zsófia – Vida, Bence – Karabulut, Aslihan – Timári, Mária – Palkó, Gábor 2022. ELTE Poetry Corpus: A Machine Annotated Database of Canonical Hungarian Poetry. In: Calzolari, Nicoletta – Béchet, Frédéric – Blache, Philippe – Choukri, Khalid – Cieri, Christopher – Declerck, Thierry – Goggi, Sara – Isahara, Hitoshi – Maegaard, Bente – Mariani, Joseph – Mazo, Hélène – Odijk, Jan – Piperidis, Stelios (eds.): Proceedings of the 13th Conference on Language Resources and Evaluation (LREC 2022). Paris: European Language Resources Association (ELRA). 3471–3478. https://doi.org/10.63317/448tnsvas4fq 
+
 Horváth Péter – Kundráth Péter – Indig Balázs – Fellegi Zsófia – Szlávich Eszter – Bajzát Tímea Borbála – Sárközi-Lindner Zsófia – Vida Bence – Karabulut Aslihan – Timári Mária – Palkó Gábor 2022. ELTE Verskorpusz – a magyar kanonikus költészet gépileg annotált adatbázisa. In: Berend Gábor – Gosztolya Gábor – Vincze Veronika (szerk.): XVIII. Magyar Számítógépes Nyelvészeti Konferencia. Szeged: Szegedi Tudományegyetem TTIK, Informatikai Intézet. 375–388.
 
-Horváth, Péter – Kundráth, Péter – Indig, Balázs – Fellegi, Zsófia – Szlávich, Eszter – Bajzát, Tímea Borbála – Sárközi-Lindner, Zsófia – Vida, Bence – Karabulut, Aslihan – Timári, Mária – Palkó, Gábor 2022. ELTE Poetry Corpus: A Machine Annotated Database of Canonical Hungarian Poetry. In: Calzolari, Nicoletta – Béchet, Frédéric – Blache, Philippe – Choukri, Khalid – Cieri, Christopher – Declerck, Thierry – Goggi, Sara – Isahara, Hitoshi – Maegaard, Bente – Mariani, Joseph – Mazo, Hélène – Odijk, Jan – Piperidis, Stelios (eds.): Proceedings of the 13th Conference on Language Resources and Evaluation (LREC 2022). Paris: European Language Resources Association (ELRA). 3471–3478.
+If you use the rhyme, rhythm, or meter annotations in the corpus, please cite the following article in addition to the papers listed above:
+
+Horváth, Péter 2026. Detecting Rhyme and Meter in Hungarian Poetry: From Algorithms to Web Tools and Research. Journal of Computational Literary Studies 5: 1-20. https://doi.org/10.48694/jcls.4315
+
+Hungarian-language descriptions of the automatic rhyme and meter detection can be found in the following papers:
+
+Horváth Péter 2021. Két eljárás magyar nyelvű versek metrumának gépi felismertetéséhez. Digitális Bölcsészet 4: 79-103. https://doi.org/10.31400/dh-hun.2021.4.2361
+
+Horváth, Péter 2024 A kanonikus magyar költészet versformakeresője. In: Tick József – Kokas Károly – Holl András (szerk.): Az oktatás, a kutatás és a közgyűjtemények digitális transzformációja felsőfokon : NETWORKSHOP 2024 : 33. Országos Informatikai Konferencia : 2024. április 3-5. Eszterházy Károly Katolikus Egyetem, Eger Budapest: Hungarnet Egyesület. 96–104. https://doi.org/10.31915/NWS.2024.12
+
+Horváth Péter 2023. Egy automatikusan generált rímszótár fejlesztése és a magyar kanonikus költészet rímszavainak néhány jellemzője In: Tick József – Kokas Károly – Holl, András (szerk.): Új technológiákkal, új tartalmakkal a jövő digitális transzformációja felé. 32. Networkshop: országos konferencia. Budapest: Hungarnet. 77–84. https://doi.org/10.31915/NWS.2023
 
 The content of the repository is licensed under the [CC BY-NC-ND](https://creativecommons.org/licenses/by-nc-nd/4.0/) license.
 
